@@ -2,9 +2,149 @@
  "part": 2,
  "repo": "gba-roms-cn-02",
  "totalParts": 8,
- "count": 120,
- "totalBytes": 912255956,
+ "count": 134,
+ "totalBytes": 1005665136,
  "games": [
+  {
+   "id": "pokemon-sapphire",
+   "title": "宝可梦 蓝宝石",
+   "file": "pokemon-sapphire.zip",
+   "sortOrder": 11,
+   "sha256": "7be9b90df314b3feb9e56264eb17416faaf92c14d4012f5d6ceff23d735b7357",
+   "size": 8518208,
+   "zipSize": 4831930,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110055-4bfd2e92b605.webp"
+  },
+  {
+   "id": "the-legend-of-zelda-the-minish-cap",
+   "title": "塞尔达传说：缩小帽",
+   "file": "the-legend-of-zelda-the-minish-cap.zip",
+   "sortOrder": 17,
+   "sha256": "c679f53d3f63c5546a363fb9fa4a62710460a6de413a75d3e2bd536ce28ba9df",
+   "size": 16777216,
+   "zipSize": 7703415,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110506-7e3d3fb4972e.jpg"
+  },
+  {
+   "id": "yu-gi-oh-the-sacred-cards",
+   "title": "游戏王7：决斗都市传说",
+   "file": "yu-gi-oh-the-sacred-cards.zip",
+   "sortOrder": 38,
+   "sha256": "9f38924b56190f3d0565f8f5061920f4363d6fa7331bcdf40384ed968e6a0255",
+   "size": 16777216,
+   "zipSize": 9981363,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111522-2cabb36118eb.jpg"
+  },
+  {
+   "id": "dragon-ball-advanced-adventure",
+   "title": "龙珠大冒险",
+   "file": "dragon-ball-advanced-adventure.zip",
+   "sortOrder": 40,
+   "sha256": "d46c3a06692a3313bcc28fca461f391653a81294e8a096f14359957bce88d201",
+   "size": 16777216,
+   "zipSize": 5477680,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111713-678887fcca75.webp"
+  },
+  {
+   "id": "banjo-kazooie-gruntys-revenge",
+   "title": "班卓熊卡祖伊：格兰蒂的复仇",
+   "file": "banjo-kazooie-gruntys-revenge.zip",
+   "sortOrder": 42,
+   "sha256": "0c3263f831febf494092b753a65872ee1c7e8428f9bde5920406dc5af6b19cee",
+   "size": 9073440,
+   "zipSize": 4421013,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111758-a60efce1371a.jpg"
+  },
+  {
+   "id": "summon-night-craft-sword-monogatari-2",
+   "title": "召唤之夜：铸剑物语2",
+   "file": "summon-night-craft-sword-monogatari-2.zip",
+   "sortOrder": 77,
+   "sha256": "eddcaaf0709ffe0228bbf9b74547fca83dac39bea8b68799ff3335912ca6746b",
+   "size": 17867653,
+   "zipSize": 12175172,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-113759-ff15c9ec1a8d.jpg"
+  },
+  {
+   "id": "pokemon-dark-rising-2",
+   "title": "宝可梦 黑暗崛起2",
+   "file": "pokemon-dark-rising-2.zip",
+   "sortOrder": 79,
+   "sha256": "31a1e34e2e27224ab3286815376f126db84a48226d5fe44f4f8a800496faec1c",
+   "size": 33554432,
+   "zipSize": 6703145,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-134658-3b4a9100e5c9.png"
+  },
+  {
+   "id": "pokemon-blue-stars-4",
+   "title": "宝可梦 蓝星4",
+   "file": "pokemon-blue-stars-4.zip",
+   "sortOrder": 98,
+   "sha256": "f2b481a4efa5cd8cdaa8d41ba41aaa27a0a369ffcc45e08a4aad20c9061fe0ba",
+   "size": 33554432,
+   "zipSize": 14694719,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-114833-14a81351283f.webp"
+  },
+  {
+   "id": "hamtaro-rainbow-rescue",
+   "title": "哈姆太郎：彩虹救援",
+   "file": "hamtaro-rainbow-rescue.zip",
+   "sortOrder": 115,
+   "sha256": "21f52eb079bc2def0c66abc58d33b17fc542416a8e0b2cfd6102ec73819b3ff5",
+   "size": 8486912,
+   "zipSize": 4261372,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115734-402c8997856f.jpg"
+  },
+  {
+   "id": "pokemon-lets-go-pikachu",
+   "title": "寶可夢 Let's Go! 皮卡丘",
+   "file": "pokemon-lets-go-pikachu.zip",
+   "sortOrder": 133,
+   "sha256": "7dc89facc75f098f16b470526d30c3223ab8a9fcc793da8ec59f7562383b8c14",
+   "size": 33554432,
+   "zipSize": 9204600,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121135-c63e20a5bbc3.jpg"
+  },
+  {
+   "id": "sonic-battle",
+   "title": "索尼克格斗",
+   "file": "sonic-battle.zip",
+   "sortOrder": 196,
+   "sha256": "536c7d7bdb37862c79d048c351b0c61ffe8380c71e1be8b15d537549272b72a9",
+   "size": 16777216,
+   "zipSize": 5815794,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110751-8b7b51358ab3.webp"
+  },
+  {
+   "id": "sonic-advance",
+   "title": "索尼克进化",
+   "file": "sonic-advance.zip",
+   "sortOrder": 197,
+   "sha256": "afc29e3325baf68a1822e88b25fcb59c8bdc29b8cdc48fa21c56defbd60ca020",
+   "size": 8388608,
+   "zipSize": 2758852,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110830-fb881c3fa3c5.webp"
+  },
+  {
+   "id": "drill-dozer",
+   "title": "钻子钻子",
+   "file": "drill-dozer.zip",
+   "sortOrder": 203,
+   "sha256": "95b8a2b69103dcbc6fae3504d6c8d93609f3e228444749670592cefcd6bcf47f",
+   "size": 8388608,
+   "zipSize": 3039300,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111036-d7a8fc97cab8.webp"
+  },
+  {
+   "id": "dr-mario-puzzle-league",
+   "title": "马里奥医生与方块盟主",
+   "file": "dr-mario-puzzle-league.zip",
+   "sortOrder": 207,
+   "sha256": "aa5326dd9110b3309e5e19408e2c4d5cbb15899292d502d4976bbe56f12ede07",
+   "size": 8388608,
+   "zipSize": 2340825,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-111302-fc4c45190527.webp"
+  },
   {
    "id": "huo-yan-wen-zhang-jie-ju",
    "title": "火焰纹章 结局（中文版）",
